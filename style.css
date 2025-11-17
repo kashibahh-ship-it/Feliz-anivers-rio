@@ -1,0 +1,144 @@
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+   =========================== */
+   body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: #6da2ce;
+    color: #333;
+    background-image: url("barbie.jpg"); /* Fundo da Barbie */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* ===========================
+   TÍTULO MICHELLE
+   =========================== */
+header h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin-top: 20px;
+    letter-spacing: 4px;
+    color: #f896d3;
+}
+
+/* ===========================
+   MENU DE NAVEGAÇÃO
+   =========================== */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 1.1rem;
+    color: #ffb5fb;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 10px;
+    background-color: #7491e0;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #4d76b3;
+    transform: scale(1.05);
+}
+
+/* ===========================
+   CARTA (FOLHA)
+   =========================== */
+.carta {
+    width: 80%;
+    max-width: 800px;
+    background: #f3d9d9;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 12px;
+    border: 3px solid #b85089;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+/* ===========================
+   BIBBLE NA BORDA DAS CARTAS
+   =========================== */
+.bibble-lado-dir, .bibble-lado-esq {
+    width: 90px;
+    height: 90px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/* Bibble direito */
+.bibble-lado-dir { right: -45px; }
+
+/* Bibble esquerdo */
+.bibble-lado-esq { left: -45px; }
+
+/* ===========================
+   BIBBLES DIREITOS POR CARTA
+   =========================== */
+.bibble-lado-dir.bibble-dir1 { background-image: url("simone.jpg"); }
+.bibble-lado-dir.bibble-dir2 { background-image: url("Bibble.jpg"); }
+.bibble-lado-dir.bibble-dir3 { background-image: url("seila.jpg"); }
+.bibble-lado-dir.bibble-dir4 { background-image: url("seila2.jpg"); }
+.bibble-lado-dir.bibble-dir5 { background-image: url("Bibble.jpg"); }
+
+/* ===========================
+   BIBBLES ESQUERDOS POR CARTA
+   =========================== */
+.bibble-lado-esq.bibble-esq1 { background-image: url("Mihhh.jpeg"); }
+.bibble-lado-esq.bibble-esq2 { background-image: url("bibble_esq2.jpg"); }
+.bibble-lado-esq.bibble-esq3 { background-image: url("bibble_esq3.jpg"); }
+.bibble-lado-esq.bibble-esq4 { background-image: url("bibble_esq4.jpg"); }
+.bibble-lado-esq.bibble-esq5 { background-image: url("bibble_esq5.jpg"); }
+
+/* ===========================
+   TÍTULOS E TEXTO DAS CARTAS
+   =========================== */
+.carta h2 {
+    margin-top: 0;
+    color: #ee87db;
+    font-size: 1.6rem;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.carta p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* ===========================
+   ANIMAÇÃO DE ABERTURA
+   =========================== */
+.animada {
+    transform-origin: top;
+    animation: abrirCarta 0.8s ease-out forwards;
+}
+
+@keyframes abrirCarta {
+    0% {
+        transform: scaleY(0);
+        opacity: 0;
+    }
+    60% {
+        transform: scaleY(1.05);
+        opacity: 1;
+    }
+    100% {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
